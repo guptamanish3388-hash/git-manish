@@ -11,3 +11,13 @@ git command
 
 // check statue of current work
 git status
+
+// how to add work
+git add -A: ye sare(all) changes ko ek baar me hi save karta hai
+git add. :- jis file me hai use file ko save karta hai
+
+// how to commit a saved file
+git commit -m "yeha par kuch message dena jaruri hai"
+
+// how to push a file on github
+git push origin main
